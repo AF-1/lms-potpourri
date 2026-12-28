@@ -1,6 +1,6 @@
 PotPourri
 ====
-![Min. LMS Version](https://raw.githubusercontent.com/AF-1/sobras/main/badges/PotPourri/min-lms.svg)<br>
+<picture><img src="https://raw.githubusercontent.com/AF-1/sobras/main/badges/PotPourri/min-lms.svg" alt="Min. LMS Version"></picture><br>
 
 <img src="screenshots/ppt_repo_icon.png" align="right" width="70px">A collection of various small [features](#features).
 
